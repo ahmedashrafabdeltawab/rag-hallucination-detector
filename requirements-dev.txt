@@ -1,0 +1,6 @@
+# Enough for the tests and lint; no PyTorch needed (one test is skipped without it)
+httpx==0.29.0
+numpy==2.6.0
+playwright==1.66.1
+pytest==9.2.0
+ruff==0.17.8

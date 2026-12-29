@@ -1,0 +1,7 @@
+# GPU build of PyTorch (use the plain PyPI build on a machine without an NVIDIA card)
+--extra-index-url https://download.pytorch.org/whl/cu124
+httpx==0.29.0
+numpy==2.6.0
+streamlit==1.69.0
+transformers==5.27.1
+torch==2.6.0+cu124

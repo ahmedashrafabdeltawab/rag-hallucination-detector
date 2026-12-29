@@ -1,0 +1,16 @@
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "light"
+primaryColor = "#9a3412"
+backgroundColor = "#fffdf7"
+secondaryBackgroundColor = "#f5efe0"
+textColor = "#29241c"
+font = "Lora:https://fonts.googleapis.com/css2?family=Lora:wght@400;600;700&display=swap"
+headingFont = "Playfair Display:https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&display=swap"
+baseRadius = "small"
+chartCategoricalColors = ["#9a3412", "#57534e"]
